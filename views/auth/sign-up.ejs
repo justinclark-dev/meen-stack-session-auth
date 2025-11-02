@@ -10,8 +10,15 @@
   <body>
     <h1>Create a new account!</h1>
     <form action="/auth/sign-up" method="POST">
+        
       <label for="username">Username:</label>
       <input type="text" name="username" id="username" />
+      <script>
+        document.getElementById('username').addEventListener('input', function() {
+            this.value = this.value.toLowerCase();
+        });
+      </script>
+
       <label for="password">Password:</label>
       <input type="password" name="password" id="password" />
       <label for="confirmPassword">Confirm Password:</label>

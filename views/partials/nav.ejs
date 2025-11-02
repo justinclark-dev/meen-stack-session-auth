@@ -1,0 +1,43 @@
+<style>
+    nav {
+        width: 100%;
+        background-color: black;
+        display: flex;
+        justify-content: space-between;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+    }
+    nav ul li {
+        white-space: nowrap;
+        flex-wrap: nowrap;
+        display: flex;
+    }
+    nav a {
+        padding: 20px;
+        display: flex;
+        background-color: #070707;
+    }
+    nav a:hover {
+        background-color: #222;
+    }
+</style>
+
+<nav>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/">About</a></li>
+        <li><a href="/">Contact</a></li>
+    </ul>
+
+    <ul>
+        <% if (user) { %>
+            <li><a href="/vip-lounge">VIP Lounge</a></li>
+            <li><a href="/auth/sign-out">Sign out</a></li>
+        <% } else { %>
+            <li><a href="/auth/sign-up">Sign up</a></li>
+            <li><a href="/auth/sign-in">sign in</a></li>
+        <% } %>
+    </ul>
+</nav>

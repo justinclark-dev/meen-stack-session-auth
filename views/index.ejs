@@ -16,6 +16,8 @@
 
 <body>
 
+    <%- include("./partials/nav.ejs") %>
+
     <% if (user) { %>
         <h1>Welcome to the app, <%= user.username %>!</h1>
         <a href="/auth/sign-out">Sign out</a>
@@ -25,6 +27,9 @@
             <a href="/auth/sign-up">Sign up</a> or <a href="/auth/sign-in">sign in</a>.
         </p>
     <% } %>
+
+    <p><a href="/vip-lounge">Get into the VIP Users Only lounge!</a></p>
+
 
 </body>
 
